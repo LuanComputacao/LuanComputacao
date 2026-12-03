@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 328" width="1200" height="328" role="img" aria-labelledby="t">
+<title id="t">Stack by pipeline stage: ingest: RabbitMQ, MQTT, WebSocket; process: Python, Apache Spark (Scala), Apache Airflow, Pandas; store: S3 / MinIO, PostgreSQL, MySQL, MongoDB, Redis; serve: FastAPI, Django, Flask, Falcon, Node.js (NestJS), PHP (Laravel); ops: Docker, AWS (S3, EC2, ECS), GitHub Actions, Linux, Git; product: TypeScript, Vue.js, React</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.spine{fill:none;stroke:#2dd4bf;stroke-width:2;stroke-dasharray:3 13;stroke-linecap:round;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}@media (prefers-reduced-motion:reduce){.spine{animation:none}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06121a"/><stop offset=".55" stop-color="#0a2430"/><stop offset="1" stop-color="#081a23"/></linearGradient></defs>
+<rect width="1200" height="328" rx="18" fill="url(#bg)"/>
+<path d="M66 49.0 L66 279.0" stroke="#1d4250" stroke-width="2"/>
+<path class="spine" d="M66 49.0 L66 279.0"/>
+<circle cx="66" cy="49.0" r="6" fill="#0c2630" stroke="#2dd4bf" stroke-width="2.5"/>
+<text x="86" y="54.5" font-size="16" font-weight="600" fill="#2dd4bf">ingest</text>
+<rect x="230" y="34.0" width="102" height="30" rx="8" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".45"/>
+<text x="281.0" y="54.0" font-size="15" fill="#d7e6ea" text-anchor="middle">RabbitMQ</text>
+<rect x="342" y="34.0" width="65" height="30" rx="8" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".45"/>
+<text x="374.5" y="54.0" font-size="15" fill="#d7e6ea" text-anchor="middle">MQTT</text>
+<rect x="417" y="34.0" width="112" height="30" rx="8" fill="#2dd4bf" fill-opacity=".1" stroke="#2dd4bf" stroke-opacity=".45"/>
+<text x="473.0" y="54.0" font-size="15" fill="#d7e6ea" text-anchor="middle">WebSocket</text>
+<circle cx="66" cy="95.0" r="6" fill="#0c2630" stroke="#a78bfa" stroke-width="2.5"/>
+<text x="86" y="100.5" font-size="16" font-weight="600" fill="#a78bfa">process</text>
+<rect x="230" y="80.0" width="84" height="30" rx="8" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".45"/>
+<text x="272.0" y="100.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Python</text>
+<rect x="324" y="80.0" width="214" height="30" rx="8" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".45"/>
+<text x="431.0" y="100.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Apache Spark (Scala)</text>
+<rect x="548" y="80.0" width="158" height="30" rx="8" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".45"/>
+<text x="627.0" y="100.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Apache Airflow</text>
+<rect x="716" y="80.0" width="84" height="30" rx="8" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".45"/>
+<text x="758.0" y="100.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Pandas</text>
+<circle cx="66" cy="141.0" r="6" fill="#0c2630" stroke="#f2c14e" stroke-width="2.5"/>
+<text x="86" y="146.5" font-size="16" font-weight="600" fill="#f2c14e">store</text>
+<rect x="230" y="126.0" width="121" height="30" rx="8" fill="#f2c14e" fill-opacity=".1" stroke="#f2c14e" stroke-opacity=".45"/>
+<text x="290.5" y="146.0" font-size="15" fill="#d7e6ea" text-anchor="middle">S3 / MinIO</text>
+<rect x="361" y="126.0" width="121" height="30" rx="8" fill="#f2c14e" fill-opacity=".1" stroke="#f2c14e" stroke-opacity=".45"/>
+<text x="421.5" y="146.0" font-size="15" fill="#d7e6ea" text-anchor="middle">PostgreSQL</text>
+<rect x="492" y="126.0" width="74" height="30" rx="8" fill="#f2c14e" fill-opacity=".1" stroke="#f2c14e" stroke-opacity=".45"/>
+<text x="529.0" y="146.0" font-size="15" fill="#d7e6ea" text-anchor="middle">MySQL</text>
+<rect x="576" y="126.0" width="93" height="30" rx="8" fill="#f2c14e" fill-opacity=".1" stroke="#f2c14e" stroke-opacity=".45"/>
+<text x="622.5" y="146.0" font-size="15" fill="#d7e6ea" text-anchor="middle">MongoDB</text>
+<rect x="679" y="126.0" width="74" height="30" rx="8" fill="#f2c14e" fill-opacity=".1" stroke="#f2c14e" stroke-opacity=".45"/>
+<text x="716.0" y="146.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Redis</text>
+<circle cx="66" cy="187.0" r="6" fill="#0c2630" stroke="#34d399" stroke-width="2.5"/>
+<text x="86" y="192.5" font-size="16" font-weight="600" fill="#34d399">serve</text>
+<rect x="230" y="172.0" width="93" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="276.5" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">FastAPI</text>
+<rect x="333" y="172.0" width="84" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="375.0" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Django</text>
+<rect x="427" y="172.0" width="74" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="464.0" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Flask</text>
+<rect x="511" y="172.0" width="84" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="553.0" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Falcon</text>
+<rect x="605" y="172.0" width="177" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="693.5" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Node.js (NestJS)</text>
+<rect x="792" y="172.0" width="149" height="30" rx="8" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".45"/>
+<text x="866.5" y="192.0" font-size="15" fill="#d7e6ea" text-anchor="middle">PHP (Laravel)</text>
+<circle cx="66" cy="233.0" r="6" fill="#0c2630" stroke="#60a5fa" stroke-width="2.5"/>
+<text x="86" y="238.5" font-size="16" font-weight="600" fill="#60a5fa">ops</text>
+<rect x="230" y="218.0" width="84" height="30" rx="8" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".45"/>
+<text x="272.0" y="238.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Docker</text>
+<rect x="324" y="218.0" width="195" height="30" rx="8" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".45"/>
+<text x="421.5" y="238.0" font-size="15" fill="#d7e6ea" text-anchor="middle">AWS (S3, EC2, ECS)</text>
+<rect x="529" y="218.0" width="158" height="30" rx="8" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".45"/>
+<text x="608.0" y="238.0" font-size="15" fill="#d7e6ea" text-anchor="middle">GitHub Actions</text>
+<rect x="697" y="218.0" width="74" height="30" rx="8" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".45"/>
+<text x="734.0" y="238.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Linux</text>
+<rect x="781" y="218.0" width="56" height="30" rx="8" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa" stroke-opacity=".45"/>
+<text x="809.0" y="238.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Git</text>
+<circle cx="66" cy="279.0" r="6" fill="#0c2630" stroke="#f472b6" stroke-width="2.5"/>
+<text x="86" y="284.5" font-size="16" font-weight="600" fill="#f472b6">product</text>
+<rect x="230" y="264.0" width="121" height="30" rx="8" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".45"/>
+<text x="290.5" y="284.0" font-size="15" fill="#d7e6ea" text-anchor="middle">TypeScript</text>
+<rect x="361" y="264.0" width="84" height="30" rx="8" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".45"/>
+<text x="403.0" y="284.0" font-size="15" fill="#d7e6ea" text-anchor="middle">Vue.js</text>
+<rect x="455" y="264.0" width="74" height="30" rx="8" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".45"/>
+<text x="492.0" y="284.0" font-size="15" fill="#d7e6ea" text-anchor="middle">React</text>
+</svg>

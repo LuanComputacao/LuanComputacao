@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="t d">
+  <title id="t">LuanComputacao · Senior Software &amp; Data Engineer</title>
+  <desc id="d">Animated data pipeline: files, IoT and APIs flow through ingest, bronze, silver and gold layers to serving; gold data also feeds an AI model training loop (neural network forward pass and a falling loss curve) whose model is served.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06121a"/>
+      <stop offset=".55" stop-color="#0a2430"/>
+      <stop offset="1" stop-color="#081a23"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".2" cy=".75" r=".5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo2" cx=".78" cy=".72" r=".35">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e3d48"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="410" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .base { fill: none; stroke: #1d4250; stroke-width: 2; }
+    .flow { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 3 13; animation: flow 1s linear infinite; }
+    .node { fill: #0c2630; stroke-width: 2; }
+    .glow { fill: none; stroke-width: 8; opacity: 0; animation: glow 2.5s ease-in-out infinite; }
+    .label { font-size: 17px; font-weight: 600; text-anchor: middle; }
+    .cap { font-size: 12px; fill: #6f97a3; text-anchor: middle; }
+    .edge-cap { font-size: 12px; fill: #6f97a3; }
+    .src { font-size: 14px; fill: #b9d3da; text-anchor: middle; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .dot { animation: beat 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    /* AI training */
+    .syn { stroke: #24485a; stroke-width: 1.2; }
+    .syn-on { stroke: #a78bfa; stroke-width: 1.4; stroke-opacity: .12; animation: fire 2s ease-in-out infinite; }
+    .neuron { fill: #0c2630; stroke: #a78bfa; stroke-width: 2; animation: act 2s ease-in-out infinite; }
+    .loss { fill: none; stroke: #a78bfa; stroke-width: 2.5; stroke-linejoin: round; stroke-dasharray: 100; animation: draw 4s ease-out infinite; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: fill 4s ease-out infinite; }
+    .chart { stroke: #16323d; stroke-width: 1; }
+    @keyframes flow { to { stroke-dashoffset: -32; } }
+    @keyframes glow { 0%, 100% { opacity: 0; } 18% { opacity: .35; } 40% { opacity: 0; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes beat { 50% { transform: scale(1.5); opacity: .5; } }
+    @keyframes act { 0%, 45%, 100% { fill: #0c2630; } 15% { fill: #a78bfa; } }
+    @keyframes fire { 0%, 45%, 100% { stroke-opacity: .12; } 15% { stroke-opacity: .9; } }
+    @keyframes draw { 0% { stroke-dashoffset: 100; } 75%, 100% { stroke-dashoffset: 0; } }
+    @keyframes fill { 0% { transform: scaleX(0); } 75%, 100% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .glow, .cursor, .dot, .syn-on, .neuron, .loss, .bar { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="410" fill="url(#bg)"/>
+    <rect width="1200" height="410" fill="url(#grid)" opacity=".7"/>
+    <rect width="1200" height="410" fill="url(#halo)"/>
+    <rect width="1200" height="410" fill="url(#halo2)"/>
+  </g>
+
+  <!-- status -->
+  <text x="1124" y="40" font-size="14" fill="#5f8794" text-anchor="end">pipeline: running</text>
+  <circle class="dot" cx="1138" cy="35" r="5" fill="#34d399"/>
+
+  <!-- row 1 edges: sources -> ingest -> bronze -> silver -> gold -> serve -->
+  <g>
+    <path class="base" d="M152 72 C200 72 205 110 250 110"/>
+    <path class="base" d="M152 110 L250 110"/>
+    <path class="base" d="M152 148 C200 148 205 110 250 110"/>
+    <path class="base" d="M380 110 L455 110"/>
+    <path class="base" d="M585 110 L655 110"/>
+    <path class="base" d="M785 110 L855 110"/>
+    <path class="base" d="M985 110 L1040 110"/>
+    <path class="base" d="M920 138 L920 200"/>
+    <path class="base" d="M1095 200 L1095 138"/>
+
+    <path class="flow" stroke="#2dd4bf" d="M152 72 C200 72 205 110 250 110"/>
+    <path class="flow" stroke="#2dd4bf" d="M152 110 L250 110" style="animation-delay:-.3s"/>
+    <path class="flow" stroke="#2dd4bf" d="M152 148 C200 148 205 110 250 110" style="animation-delay:-.6s"/>
+    <path class="flow" stroke="#cd7f32" d="M380 110 L455 110"/>
+    <path class="flow" stroke="#c3ccd6" d="M585 110 L655 110"/>
+    <path class="flow" stroke="#f2c14e" d="M785 110 L855 110"/>
+    <path class="flow" stroke="#34d399" d="M985 110 L1040 110"/>
+    <path class="flow" stroke="#f2c14e" d="M920 138 L920 200"/>
+    <path class="flow" stroke="#a78bfa" d="M1095 200 L1095 138"/>
+  </g>
+  <text class="edge-cap" x="930" y="174">features</text>
+  <text class="edge-cap" x="1105" y="174">model</text>
+
+  <!-- sources -->
+  <g>
+    <rect x="60" y="57" width="92" height="30" rx="15" fill="#0c2630" stroke="#2a5664"/>
+    <text class="src" x="106" y="77">Files</text>
+    <rect x="60" y="95" width="92" height="30" rx="15" fill="#0c2630" stroke="#2a5664"/>
+    <text class="src" x="106" y="115">IoT</text>
+    <rect x="60" y="133" width="92" height="30" rx="15" fill="#0c2630" stroke="#2a5664"/>
+    <text class="src" x="106" y="153">APIs</text>
+  </g>
+
+  <!-- row 1 stages: glow pulses travel left to right -->
+  <g>
+    <rect class="glow" x="250" y="82" width="130" height="56" rx="10" stroke="#2dd4bf"/>
+    <rect class="node" x="250" y="82" width="130" height="56" rx="10" stroke="#2dd4bf"/>
+    <text class="label" x="315" y="106" fill="#2dd4bf">ingest</text>
+    <text class="cap" x="315" y="125">stream · batch</text>
+
+    <rect class="glow" x="455" y="82" width="130" height="56" rx="10" stroke="#cd7f32" style="animation-delay:.4s"/>
+    <rect class="node" x="455" y="82" width="130" height="56" rx="10" stroke="#cd7f32"/>
+    <text class="label" x="520" y="106" fill="#cd7f32">bronze</text>
+    <text class="cap" x="520" y="125">raw</text>
+
+    <rect class="glow" x="655" y="82" width="130" height="56" rx="10" stroke="#c3ccd6" style="animation-delay:.8s"/>
+    <rect class="node" x="655" y="82" width="130" height="56" rx="10" stroke="#c3ccd6"/>
+    <text class="label" x="720" y="106" fill="#c3ccd6">silver</text>
+    <text class="cap" x="720" y="125">validated</text>
+
+    <rect class="glow" x="855" y="82" width="130" height="56" rx="10" stroke="#f2c14e" style="animation-delay:1.2s"/>
+    <rect class="node" x="855" y="82" width="130" height="56" rx="10" stroke="#f2c14e"/>
+    <text class="label" x="920" y="106" fill="#f2c14e">gold</text>
+    <text class="cap" x="920" y="125">curated</text>
+
+    <rect class="glow" x="1040" y="82" width="110" height="56" rx="10" stroke="#34d399" style="animation-delay:1.6s"/>
+    <rect class="node" x="1040" y="82" width="110" height="56" rx="10" stroke="#34d399"/>
+    <text class="label" x="1095" y="106" fill="#34d399">serve</text>
+    <text class="cap" x="1095" y="125">APIs · models</text>
+  </g>
+
+  <!-- header -->
+  <text x="60" y="290" font-size="46" font-weight="700" fill="#e6f4f1">LuanComputacao</text>
+  <text x="60" y="328" font-size="19" fill="#8fb3bd">Senior Software &amp; Data Engineer</text>
+  <text x="60" y="358" font-size="16" fill="#6f97a3">data platforms · backend systems · AI-assisted engineering<tspan class="cursor" fill="#2dd4bf"> ▍</tspan></text>
+
+  <!-- AI training block -->
+  <rect class="glow" x="700" y="200" width="450" height="190" rx="12" stroke="#a78bfa" style="animation-delay:2s"/>
+  <rect class="node" x="700" y="200" width="450" height="190" rx="12" stroke="#a78bfa"/>
+  <text x="722" y="230" font-size="17" font-weight="600" fill="#a78bfa">train</text>
+
+  <!-- neural network: forward pass lights up layer by layer -->
+  <g>
+    <g class="syn">
+      <path d="M745 275 L815 262 M745 275 L815 298 M745 275 L815 334 M745 275 L815 370
+               M745 315 L815 262 M745 315 L815 298 M745 315 L815 334 M745 315 L815 370
+               M745 355 L815 262 M745 355 L815 298 M745 355 L815 334 M745 355 L815 370"/>
+      <path d="M815 262 L885 295 M815 298 L885 295 M815 334 L885 295 M815 370 L885 295
+               M815 262 L885 335 M815 298 L885 335 M815 334 L885 335 M815 370 L885 335"/>
+    </g>
+    <path class="syn-on" style="animation-delay:.15s" d="M745 275 L815 262 M745 275 L815 298 M745 275 L815 334 M745 275 L815 370
+             M745 315 L815 262 M745 315 L815 298 M745 315 L815 334 M745 315 L815 370
+             M745 355 L815 262 M745 355 L815 298 M745 355 L815 334 M745 355 L815 370"/>
+    <path class="syn-on" style="animation-delay:.5s" d="M815 262 L885 295 M815 298 L885 295 M815 334 L885 295 M815 370 L885 295
+             M815 262 L885 335 M815 298 L885 335 M815 334 L885 335 M815 370 L885 335"/>
+    <circle class="neuron" cx="745" cy="275" r="8"/>
+    <circle class="neuron" cx="745" cy="315" r="8"/>
+    <circle class="neuron" cx="745" cy="355" r="8"/>
+    <circle class="neuron" cx="815" cy="262" r="8" style="animation-delay:.35s"/>
+    <circle class="neuron" cx="815" cy="298" r="8" style="animation-delay:.35s"/>
+    <circle class="neuron" cx="815" cy="334" r="8" style="animation-delay:.35s"/>
+    <circle class="neuron" cx="815" cy="370" r="8" style="animation-delay:.35s"/>
+    <circle class="neuron" cx="885" cy="295" r="8" style="animation-delay:.7s"/>
+    <circle class="neuron" cx="885" cy="335" r="8" style="animation-delay:.7s"/>
+  </g>
+
+  <!-- loss curve: draws itself each cycle while the epoch bar fills -->
+  <g>
+    <text class="edge-cap" x="940" y="238">loss</text>
+    <path class="chart" d="M940 260 L1130 260 M940 290 L1130 290 M940 320 L1130 320"/>
+    <path d="M940 245 L940 350 L1130 350" fill="none" stroke="#2a5664" stroke-width="1.5"/>
+    <path class="loss" pathLength="100" d="M942 250 L960 278 L979 300 L997 318 L1016 323 L1034 333 L1052 330 L1071 338 L1089 341 L1108 340 L1126 343"/>
+    <text class="edge-cap" x="940" y="377">epochs</text>
+    <rect x="1000" y="368" width="130" height="6" rx="3" fill="#16323d"/>
+    <rect class="bar" x="1000" y="368" width="130" height="6" rx="3" fill="#a78bfa"/>
+  </g>
+</svg>
